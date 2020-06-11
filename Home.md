@@ -11,3 +11,11 @@ sudo a2enmod fastcgi
 wget http://apache.uvigo.es//httpd/mod_fcgid/mod_fcgid-2.3.9.tar.gz
 
 tar xvf mod_fcgid-2.3.9.tar.gz
+
+cd mod_fcgid-2.3.9
+
+./configure.apxs
+
+make
+
+sudo make install
