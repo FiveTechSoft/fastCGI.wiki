@@ -5,3 +5,8 @@ wget https://mirrors.edge.kernel.org/ubuntu/pool/multiverse/liba/libapache-mod-f
 sudo dpkg -i libapache2-mod-fastcgi_2.4.7~0910052141-1.2_amd64.deb
 
 sudo a2enmod fastcgi
+
+2 intento:
+
+wget http://apache.uvigo.es//httpd/mod_fcgid/mod_fcgid-2.3.9.tar.gz
+
